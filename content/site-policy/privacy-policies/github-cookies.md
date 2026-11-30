@@ -31,11 +31,13 @@ GitHub | `_gh_sess` | This cookie is used for temporary application and framewor
 GitHub | `gist_oauth_csrf` | This cookie is set by Gist to ensure the user that started the oauth flow is the same user that completes it. | Deleted when oauth state is validated
 GitHub | `gist_user_session` | This cookie is used by Gist when running on a separate host. | Two weeks
 GitHub | `has_recent_activity` | This cookie is used to prevent showing the security interstitial to users that have visited the app recently. | One hour
+GitHub | `__Host-ghlw` | This cookie is used to ensure that after you make a change, your next requests see that change rather than outdated data. | Session
 GitHub | `__Host-gist_user_session_same_site` | This cookie is set to ensure that browsers that support SameSite cookies can check to see if a request originates from GitHub. | Two weeks
 GitHub | `__Host-user_session_same_site` | This cookie is set to ensure that browsers that support SameSite cookies can check to see if a request originates from GitHub. | Two weeks
 GitHub | `logged_in` | This cookie is used to signal to us that the user is already logged in. | One year
 GitHub | `marketplace_repository_ids` | This cookie is used for the marketplace installation flow. | One hour
 GitHub | `marketplace_suggested_target_id` | This cookie is used for the marketplace installation flow. | One hour
+GitHub | `notifications_web_disabled` | This cookie caches whether web notifications are disabled, so the global navigation notifications indicator can be rendered without an additional lookup. | One month
 GitHub | `_octo` | This cookie is used for session management including caching of dynamic content, conditional feature access, support request metadata, and first party analytics. | One year
 GitHub | `org_transform_notice` | This cookie is used to provide notice during organization transforms. | One hour
 GitHub | `private_mode_user_session` | This cookie is used for Enterprise authentication requests. | Two weeks

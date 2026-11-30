@@ -5,7 +5,9 @@ permissions: '{% data reusables.permissions.dependabot-yml-configure %}'
 allowTitleToDifferFromFilename: true
 contentType: how-tos
 versions:
-  feature: dependabot-multi-ecosystem-support
+  fpt: '*'
+  ghec: '*'
+  ghes: '*'
 shortTitle: Configure multi-ecosystem updates
 redirect_from:
   - /code-security/dependabot/working-with-dependabot/configuring-multi-ecosystem-updates
@@ -91,7 +93,7 @@ updates:
     multi-ecosystem-group: "infrastructure"
 ```
 
-For a complete list of available options, see [AUTOTITLE](/code-security/reference/supply-chain-security/dependabot-options-reference#multi-ecosystem-groups).
+For a complete list of available options, see [AUTOTITLE](/code-security/reference/supply-chain-security/dependabot-options-reference#multi-ecosystem-groups-).
 
 ## 5. Verify your configuration
 
